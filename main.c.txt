@@ -1,0 +1,21 @@
+#include <stdio.h>
+
+void makePositive(int *num)
+{
+   if(*num < 0)
+   {
+       *num *= -1;
+   }
+}
+
+int main()
+{
+    int number = -15;
+    int *num = &number;
+
+    makePositive(num);
+
+    printf("Updated number:%d\n",*num);
+    
+    return 0;
+}
